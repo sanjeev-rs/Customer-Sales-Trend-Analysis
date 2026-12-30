@@ -1,0 +1,40 @@
+INTERN CIRCLE PROJECT 03 — ANALYSIS SUMMARY
+Dataset: synthetic practice orders (not real customer data)
+
+total_revenue: 2404233.29
+total_orders: 2000
+unique_customers: 300
+average_order_value: 1202.116645
+best_month: 2025-02
+best_month_revenue: 232027.2
+worst_month: 2025-08
+worst_month_revenue: 179783.75
+top_category: Fashion
+top_category_revenue: 853984.93
+top_category_share: 0.3552005263183092
+top_10_percent_customers: 30
+top_10_percent_revenue_share: 0.18938759890476348
+
+Category performance:
+             total_revenue  average_order_value  order_count
+category                                                    
+Fashion          853984.93              1219.98          700
+Electronics      722645.53              1163.68          621
+Home             464114.66              1218.15          381
+Books            363488.17              1219.76          298
+
+Monthly revenue and growth:
+           revenue  mom_growth_pct
+month                             
+2025-01  193341.87             NaN
+2025-02  232027.20           20.01
+2025-03  206327.14          -11.08
+2025-04  197310.20           -4.37
+2025-05  194090.49           -1.63
+2025-06  221889.83           14.32
+2025-07  221813.81           -0.03
+2025-08  179783.75          -18.95
+2025-09  180569.95            0.44
+2025-10  183418.13            1.58
+2025-11  191512.71            4.41
+2025-12  202148.21            5.55
